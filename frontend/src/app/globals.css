@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  --font-mono: var(--font-ui);
+  background: #101214;
+  color: #f4f7fa;
+  font-family: var(--font-ui), system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.brand-title {
+  font-family: var(--font-brand), sans-serif;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: #e4edf7;
+}
+
+input, button, select {
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #7ee2a8 !important;
+  box-shadow: 0 0 0 2px rgba(126, 226, 168, 0.16);
+}
+
+input::placeholder {
+  color: #7f8a96;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #15181c; }
+::-webkit-scrollbar-thumb { background: #4b5563; }
+
+@keyframes pulse-border {
+  0%, 100% { border-color: #3b424a; }
+  50% { border-color: #6b7683; }
+}
+
+.skeleton {
+  background: #171a1d;
+  border: 1px solid #3b424a;
+  animation: pulse-border 1.8s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #3b424a;
+  border-top-color: #7ee2a8;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}

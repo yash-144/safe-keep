@@ -5,9 +5,7 @@ A multi-vault savings dApp on Stellar testnet. Lock XLM in named vaults until a 
 ## Demo & Testing
 
 **Video Demo:**  
-<video src="./demo.mp4" controls="controls" width="100%" style="max-width: 800px;">
-  Your browser does not support the video tag. <a href="./demo.mp4">Click here to view the demo</a>.
-</video>
+[Click here to watch the Demo Video](./demo.mp4)
 
 **Passing Tests:**  
 ![Passing tests screenshot](./tests.png)
@@ -37,7 +35,7 @@ A multi-vault savings dApp on Stellar testnet. Lock XLM in named vaults until a 
 
 ```bash
 # 1. Clone
-git clone <your-repo-link>
+git clone https://github.com/yash-144/safe-keep.git
 cd stellar-savings-vault
 
 # 2. Install frontend

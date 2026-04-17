@@ -2,6 +2,16 @@
 
 A multi-vault savings dApp on Stellar testnet. Lock XLM in named vaults until a chosen date — early withdrawal costs a 5% penalty. Designed with a clean, modern, and dark-themed UI.
 
+## Demo & Testing
+
+**Video Demo:**  
+<video src="./demo.mp4" controls="controls" width="100%" style="max-width: 800px;">
+  Your browser does not support the video tag. <a href="./demo.mp4">Click here to view the demo</a>.
+</video>
+
+**Passing Tests:**  
+![Passing tests screenshot](./tests.png)
+
 ## Features
 
 - **Multi-vault savings** — Create unlimited named vaults per wallet.
